@@ -1,8 +1,19 @@
+### 240301
+Added VC Grasta for free characters.  
+Changed the grasta menu name to "VC Grasta".  
+Added feature to navigate to other pages by select box.  
+Other tranlation and minor fixes
+
+<br>
+
+### 240225
+Fixed missing class change info of Ewella(AS).
+
 ### 240224
 Updated [v3.5.70]
 
 ### 240213
-Moved the site information button  
+Moved the site information button.  
 Added Melissa's stellar panel image (It was missing)
 
 ### 240208
@@ -10,8 +21,6 @@ Updated [v3.5.60]
 
 [v3.5.60]: https://api-ap.another-eden.games/asset/notice_v2/view/512?language=en
 [v3.5.70]: https://api-ap.another-eden.games/asset/notice_v2/view/516?language=en
-
-<br>
 
 ### 240203
 

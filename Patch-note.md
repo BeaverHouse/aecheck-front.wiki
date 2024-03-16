@@ -1,10 +1,19 @@
+### 240312
+Added Tiramisu's manifest data
+
+### 240309
+Updated [v3.5.70 additional update]  
+Updated some character links
+
+[v3.5.70 additional update]: https://api-ap.another-eden.games/asset/notice_v2/view/519?language=en
+
+<br>
+
 ### 240301
 Added VC Grasta for free characters.  
 Changed the grasta menu name to "VC Grasta".  
 Added feature to navigate to other pages by select box.  
 Other tranlation and minor fixes
-
-<br>
 
 ### 240225
 Fixed missing class change info of Ewella(AS).

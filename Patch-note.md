@@ -1,3 +1,14 @@
+### 240327
+Fixed the memoir filter options
+
+### 240321
+Updated [v3.6.0]  
+Fix some spacing issues
+
+[v3.6.0]: https://api-ap.another-eden.games/asset/notice_v2/view/523?language=en
+
+<br>
+
 ### 240312
 Added Tiramisu's manifest data
 
@@ -6,8 +17,6 @@ Updated [v3.5.70 additional update]
 Updated some character links
 
 [v3.5.70 additional update]: https://api-ap.another-eden.games/asset/notice_v2/view/519?language=en
-
-<br>
 
 ### 240301
 Added VC Grasta for free characters.  

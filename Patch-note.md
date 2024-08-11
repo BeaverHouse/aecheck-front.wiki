@@ -1,3 +1,16 @@
+### 240811
+Changed color scheme to improve colorblinded people's UX  
+Set element sort to default
+
+### 240525 ~ 240727 
+Data update
+
+### 240511
+Data update + Buddy info type fix
+
+### 240412 ~ 240425
+Data update
+
 ### 240327
 Fixed the memoir filter options
 

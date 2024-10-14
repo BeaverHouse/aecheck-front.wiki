@@ -1,29 +1,31 @@
-Hello. It's been a while.
+Hello. It's been a while.  
 There will be some changes on the website, so I wrote this article for the notice.
 
-It's not going to make a big difference in using the website,
+It's not going to make a big difference in using the website,  
 the main goal is to improve some of the UX and features.
 
-Link to the test site: https://dev.aecheck.com/
+**Link to the test site: https://dev.aecheck.com/**
 
 1. Now AE Check will be served with data server.
 
-So far, AE Check has been operating without a data server,
-So the update was a little slow and there were some functional limitations.
+   So far, AE Check has been operating without a data server,
+   So the update was a little slow and there were some functional limitations.
 
-I also knew this issue from the past, so I constructed a new server.
-However, **it may be unstable because the server is running on my personal device**. (I'll think about countermeasure before reflecting v3.1)
+   I also knew this issue from the past, so I constructed a new server.
+   However, **it may be unstable because the server is running on my personal device**. (I'll think about countermeasure before reflecting v3.1)
 
-I think the game data update will be slightly faster,
-and some functional limits will also be resolved.
+   I think the game data update will be slightly faster,
+   and some functional limits will also be resolved.
 
 2. UI improvements
 
-- Recently, @nhhai gave me good feedback, so I changed the check UI via https://github.com/BeaverHouse/aecheck-v3/issues/35.
-- I tried to resolve the inconvenience caused by the v3 migration.
-- In addition, I added more detailed options like buddy-character relations and 4-star memoir info.
+   - Recently, [@nhhai](https://github.com/nhhai) gave me good feedback, so I changed the check UI via **[This issue](https://github.com/BeaverHouse/aecheck-v3/issues/35)**.
+   - I tried to resolve the inconvenience caused by the v3 migration.
+   - In addition, I added more detailed options like buddy-character relations and 4-star memoir info.
 
-There will be enough time to test the website.
+<br>
+
+There will be enough time to test the website.  
 Feel free to give feedback by e-mail, GitHub, or other available methods.
 
 Thank you.
